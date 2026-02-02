@@ -1,0 +1,309 @@
+/* Shell */
+.list-shell {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #2C2B30, #4F4F51);
+  padding: 40px 20px;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: #D6D6D6;
+}
+
+/* Header */
+.list-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.list-header h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+  color: #F2C4CE;
+}
+
+.list-header p {
+  font-size: 18px;
+  opacity: 0.8;
+}
+
+/* Search Bar */
+.search-bar {
+  max-width: 600px;
+  margin: 0 auto 40px;
+  display: flex;
+  gap: 12px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 14px 20px;
+  border: 1px solid #4F4F51;
+  border-radius: 30px;
+  background: #2C2B30;
+  color: #D6D6D6;
+  font-size: 16px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #F58F7C;
+  box-shadow: 0 0 0 3px rgba(245, 143, 124, 0.1);
+}
+
+.search-input::placeholder {
+  color: #888;
+}
+
+/* Filter Section */
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  margin-bottom: 12px;
+  user-select: none;
+}
+
+.filter-header h3 {
+  font-size: 16px;
+  color: #F2C4CE;
+  letter-spacing: 0.3px;
+  margin: 0;
+}
+
+.toggle-icon {
+  font-size: 20px;
+  color: #F58F7C;
+  font-weight: 300;
+  transition: transform 0.2s;
+}
+
+.filter-options-wrapper {
+  position: relative;
+}
+
+.filter-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 240px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.filter-options.scroll-indicator {
+  scrollbar-width: thin;
+  scrollbar-color: #4F4F51 transparent;
+}
+
+.filter-options.scroll-indicator::-webkit-scrollbar {
+  width: 6px;
+}
+
+.filter-options.scroll-indicator::-webkit-scrollbar-thumb {
+  background: #4F4F51;
+  border-radius: 3px;
+}
+
+.scroll-hint {
+  font-size: 12px;
+  color: #888;
+  text-align: center;
+  margin-top: 8px;
+  font-style: italic;
+}
+
+/* Main Layout */
+.main-layout {
+  display: flex;
+  gap: 32px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* Filters Sidebar */
+.filters-sidebar {
+  flex: 0 0 260px;
+  background: #2C2B30;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  border: 1px solid #4F4F51;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.filter-section {
+  margin-bottom: 28px;
+}
+
+.filter-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.filter-label:hover {
+  color: #F58F7C;
+}
+
+.filter-label input[type="checkbox"] {
+  accent-color: #F58F7C;
+  width: 16px;
+  height: 16px;
+}
+
+.clear-filters-btn {
+  width: 100%;
+  padding: 10px;
+  background: transparent;
+  border: 1px solid #F58F7C;
+  color: #F58F7C;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.clear-filters-btn:hover {
+  background: #F58F7C;
+  color: #2C2B30;
+}
+
+/* Content Area */
+.content-area {
+  flex: 1;
+}
+
+.results-count {
+  margin-bottom: 20px;
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+/* Grid */
+.trainers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+/* Card */
+.trainer-card {
+  background: #2C2B30;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+  border: 1px solid #4F4F51;
+}
+
+.trainer-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  border-color: #F58F7C;
+}
+
+/* Card Header */
+.card-header h2 {
+  font-size: 22px;
+  margin-bottom: 4px;
+  color: #F2C4CE;
+}
+
+.card-header .title {
+  font-size: 15px;
+  color: #D6D6D6;
+  margin: 0 0 8px 0;
+}
+
+.card-header .exp {
+  display: inline-block;
+  padding: 4px 12px;
+  background: rgba(245, 143, 124, 0.15);
+  color: #F58F7C;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Card Body */
+.card-body {
+  margin-top: 16px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-chip {
+  background: #4F4F51;
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #D6D6D6;
+}
+
+.more-skills {
+  background: transparent;
+  border: 1px solid #4F4F51;
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  color: #F58F7C;
+  font-weight: 600;
+}
+
+/* Card Footer */
+.card-footer {
+  margin-top: 20px;
+  text-align: right;
+}
+
+.view-profile-btn {
+  background: linear-gradient(135deg, #F58F7C, #F2C4CE);
+  color: #2C2B30;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.view-profile-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(245, 143, 124, 0.4);
+}
+
+/* Empty */
+.empty-state {
+  text-align: center;
+  color: #D6D6D6;
+  opacity: 0.7;
+  margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .main-layout {
+    flex-direction: column;
+  }
+
+  .filters-sidebar {
+    flex: none;
+    max-height: none;
+  }
+
+  .trainers-grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+}

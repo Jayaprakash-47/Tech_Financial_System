@@ -1,0 +1,141 @@
+<div class="list-shell">
+
+  <header class="list-header">
+    <h1>Explore Trainers</h1>
+    <p>Find the perfect mentor for your journey</p>
+  </header>
+
+  <!-- Search Bar -->
+  <div class="search-bar">
+    <input
+      type="text"
+      placeholder="Search by name..."
+      [(ngModel)]="searchText"
+      (input)="applyFilters()"
+      class="search-input"
+    />
+    <input
+      type="text"
+      placeholder="Filter by title..."
+      [(ngModel)]="titleFilter"
+      (input)="applyFilters()"
+      class="search-input"
+    />
+  </div>
+
+  <div class="main-layout">
+    <!-- Filters Sidebar -->
+    <aside class="filters-sidebar">
+      <!-- Experience -->
+      <div class="filter-section">
+        <div class="filter-header" (click)="experienceOpen = !experienceOpen">
+          <h3>Experience</h3>
+          <span class="toggle-icon">{{ experienceOpen ? '−' : '+' }}</span>
+        </div>
+        <div class="filter-options" *ngIf="experienceOpen">
+          <label *ngFor="let range of experienceOptions" class="filter-label">
+            <input
+              type="checkbox"
+              [checked]="selectedExperience.includes(range)"
+              (change)="onExperienceToggle(range, $event)"
+            />
+            {{ range }} years
+          </label>
+        </div>
+      </div>
+
+      <!-- Role -->
+      <div class="filter-section">
+        <div class="filter-header" (click)="roleOpen = !roleOpen">
+          <h3>Role</h3>
+          <span class="toggle-icon">{{ roleOpen ? '−' : '+' }}</span>
+        </div>
+        <div class="filter-options" *ngIf="roleOpen">
+          <label *ngFor="let role of roleOptions" class="filter-label">
+            <input
+              type="checkbox"
+              [checked]="selectedRoles.includes(role)"
+              (change)="onRoleToggle(role, $event)"
+            />
+            {{ role }}
+          </label>
+        </div>
+      </div>
+
+      <!-- Skills -->
+      <div class="filter-section">
+        <div class="filter-header" (click)="skillsOpen = !skillsOpen">
+          <h3>Skills</h3>
+          <span class="toggle-icon">{{ skillsOpen ? '−' : '+' }}</span>
+        </div>
+        <div class="filter-options-wrapper" *ngIf="skillsOpen">
+          <div class="filter-options" [class.scroll-indicator]="allSkills.length > 12">
+            <label *ngFor="let skill of allSkills" class="filter-label">
+              <input
+                type="checkbox"
+                [checked]="selectedSkills.includes(skill)"
+                (change)="onSkillToggle(skill, $event)"
+              />
+              {{ skill }}
+            </label>
+          </div>
+          <div class="scroll-hint" *ngIf="allSkills.length > 12">Scroll for more skills</div>
+        </div>
+      </div>
+
+      <button class="clear-filters-btn" (click)="clearFilters()">Clear All</button>
+    </aside>
+
+    <!-- Content Area -->
+    <main class="content-area">
+      <!-- Loading / Error -->
+      <div class="list-card" *ngIf="loading">
+        <div class="empty-state">Loading trainers...</div>
+      </div>
+
+      <div class="list-card" *ngIf="error" style="color: #b91c1c; background: #fee2e2; padding: 12px; border-radius: 8px;">
+        {{ error }}
+      </div>
+
+      <!-- Results Count -->
+      <div class="results-count" *ngIf="!loading && !error">
+        <p>{{ filteredTrainers.length }} trainer{{ filteredTrainers.length !== 1 ? 's' : '' }} found</p>
+      </div>
+
+      <!-- Trainer Cards Grid -->
+      <div class="trainers-grid" *ngIf="!loading && !error">
+        <div
+          class="trainer-card"
+          *ngFor="let trainer of filteredTrainers"
+          (click)="goToTrainer(trainer.id)"
+        >
+          <div class="card-header">
+            <h2>{{ trainer.name }}</h2>
+            <p class="title">{{ trainer.title }}</p>
+            <span class="exp">{{ trainer.experience }}+ years</span>
+          </div>
+
+          <div class="card-body">
+            <div class="skills">
+              <span class="skill-chip" *ngFor="let skill of trainer.skills.slice(0, 6)">
+                {{ skill }}
+              </span>
+              <span class="more-skills" *ngIf="trainer.skills.length > 6">
+                +{{ trainer.skills.length - 6 }} more
+              </span>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <button class="view-profile-btn">View Profile</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="empty-state" *ngIf="!loading && !error && filteredTrainers.length === 0">
+        No trainers match your filters.
+      </div>
+    </main>
+  </div>
+
+</div>

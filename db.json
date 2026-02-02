@@ -1,0 +1,184 @@
+{
+  "trainers": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "title": "Senior Technical Trainer",
+      "email": "john.doe@example.com",
+      "experience": 6,
+      "skills": ["Angular", "Java", "Spring Boot", "REST APIs", "Docker", "AWS"],
+      "projects": [
+        {
+          "id": 101,
+          "name": "Learning Management System",
+          "description": "Designed and delivered a scalable LMS platform for online training and assessments."
+        },
+        {
+          "id": 102,
+          "name": "Enterprise Web Application",
+          "description": "Built a full-stack enterprise web application with Angular frontend and Java backend."
+        },
+        {
+          "id": 103,
+          "name": "Cloud Deployment Automation",
+          "description": "Automated CI/CD pipelines and cloud deployments using Docker and AWS."
+        }
+      ],
+      "resume": "assets/resume/john-resume.pdf",
+      "pastExperience": [
+        { "company": "Tech Academy", "role": "Lead Trainer", "duration": "2021-2024", "earnings": "$120,000", "trainings": 48, "rating": 4.8 },
+        { "company": "EduCorp", "role": "Senior Trainer", "duration": "2019-2021", "earnings": "$95,000", "trainings": 32, "rating": 4.6 }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Alice Smith",
+      "title": "Full-Stack Developer & Mentor",
+      "email": "alice.smith@example.com",
+      "experience": 8,
+      "skills": ["React", "Node.js", "TypeScript", "GraphQL", "PostgreSQL", "Kubernetes"],
+      "projects": [
+        {
+          "id": 201,
+          "name": "E-Commerce Platform",
+          "description": "Led the development of a modern e-commerce platform with React and Node.js."
+        },
+        {
+          "id": 202,
+          "name": "Real-Time Analytics Dashboard",
+          "description": "Built a real-time analytics dashboard using WebSocket and GraphQL."
+        },
+        {
+          "id": 203,
+          "name": "Microservices Migration",
+          "description": "Migrated a monolith to microservices on Kubernetes."
+        }
+      ],
+      "resume": "assets/resume/alice-resume.pdf",
+      "pastExperience": [
+        { "company": "DevWorks", "role": "Full-Stack Mentor", "duration": "2020-2024", "earnings": "$130,000", "trainings": 55, "rating": 4.9 },
+        { "company": "StartupHub", "role": "Frontend Lead", "duration": "2018-2020", "earnings": "$105,000", "trainings": 28, "rating": 4.7 }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Bob Lee",
+      "title": "DevOps & Cloud Architect",
+      "email": "bob.lee@example.com",
+      "experience": 10,
+      "skills": ["Terraform", "AWS", "Azure", "CI/CD", "Python", "Go"],
+      "projects": [
+        {
+          "id": 301,
+          "name": "Infrastructure as Code",
+          "description": "Implemented IaC with Terraform across multi-cloud environments."
+        },
+        {
+          "id": 302,
+          "name": "Zero Trust Security",
+          "description": "Designed and deployed a zero-trust security framework."
+        },
+        {
+          "id": 303,
+          "name": "Auto-Scaling Platform",
+          "description": "Built an auto-scaling platform for containerized workloads."
+        }
+      ],
+      "resume": "assets/resume/bob-resume.pdf",
+      "pastExperience": [
+        { "company": "CloudOps Inc", "role": "DevOps Trainer", "duration": "2019-2024", "earnings": "$140,000", "trainings": 62, "rating": 4.9 },
+        { "company": "InfraTech", "role": "Cloud Architect", "duration": "2016-2019", "earnings": "$115,000", "trainings": 41, "rating": 4.8 }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Emily Chen",
+      "title": "Data Science & ML Engineer",
+      "email": "emily.chen@example.com",
+      "experience": 5,
+      "skills": ["Python", "TensorFlow", "Pandas", "Scikit-Learn", "SQL", "Tableau"],
+      "projects": [
+        {
+          "id": 401,
+          "name": "Customer Churn Prediction",
+          "description": "Built a machine learning model to predict customer churn with 85% accuracy."
+        },
+        {
+          "id": 402,
+          "name": "Sales Forecasting Dashboard",
+          "description": "Developed an interactive dashboard for sales forecasting using Tableau and Python."
+        },
+        {
+          "id": 403,
+          "name": "Recommendation Engine",
+          "description": "Implemented a collaborative filtering recommendation engine for an e-commerce platform."
+        }
+      ],
+      "resume": "assets/resume/emily-resume.pdf",
+      "pastExperience": [
+        { "company": "DataLabs", "role": "ML Trainer", "duration": "2021-2024", "earnings": "$125,000", "trainings": 38, "rating": 4.7 },
+        { "company": "Analytics Pro", "role": "Data Scientist", "duration": "2019-2021", "earnings": "$100,000", "trainings": 22, "rating": 4.5 }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "David Kumar",
+      "title": "Mobile App Developer",
+      "email": "david.kumar@example.com",
+      "experience": 7,
+      "skills": ["Flutter", "Dart", "React Native", "Firebase", "Swift", "Kotlin"],
+      "projects": [
+        {
+          "id": 501,
+          "name": "Fitness Tracking App",
+          "description": "Led the development of a cross-platform fitness tracking app with Flutter."
+        },
+        {
+          "id": 502,
+          "name": "E-Commerce Mobile App",
+          "description": "Built a fully-featured e-commerce mobile app using React Native and Firebase."
+        },
+        {
+          "id": 503,
+          "name": "Social Media Integration",
+          "description": "Integrated social media login and sharing features in multiple mobile apps."
+        }
+      ],
+      "resume": "assets/resume/david-resume.pdf",
+      "pastExperience": [
+        { "company": "MobilityWorks", "role": "Mobile Trainer", "duration": "2020-2024", "earnings": "$118,000", "trainings": 44, "rating": 4.6 },
+        { "company": "AppStudio", "role": "Senior Mobile Dev", "duration": "2018-2020", "earnings": "$96,000", "trainings": 27, "rating": 4.5 }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Sophia Turner",
+      "title": "UI/UX Designer & Frontend Dev",
+      "email": "sophia.turner@example.com",
+      "experience": 6,
+      "skills": ["Figma", "Adobe XD", "JavaScript", "Vue.js", "Sass", "Accessibility"],
+      "projects": [
+        {
+          "id": 601,
+          "name": "Design System Library",
+          "description": "Created a comprehensive design system and component library for a large enterprise."
+        },
+        {
+          "id": 602,
+          "name": "Mobile Banking Redesign",
+          "description": "Redesigned the mobile banking app UX, improving user satisfaction by 30%."
+        },
+        {
+          "id": 603,
+          "name": "Accessible Web App",
+          "description": "Built an accessible web app compliant with WCAG 2.1 AA standards."
+        }
+      ],
+      "resume": "assets/resume/sophia-resume.pdf",
+      "pastExperience": [
+        { "company": "DesignHub", "role": "UX Trainer", "duration": "2021-2024", "earnings": "$110,000", "trainings": 36, "rating": 4.8 },
+        { "company": "PixelPerfect", "role": "Senior UI Designer", "duration": "2019-2021", "earnings": "$92,000", "trainings": 24, "rating": 4.6 }
+      ]
+    }
+  ]
+}

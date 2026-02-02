@@ -1,1 +1,87 @@
-<p>trainer-dashboard works!</p>
+<div class="profile-shell">
+
+  <!-- Top Bar -->
+  <header class="top-bar">
+    <div class="brand">Trainer Portfolio</div>
+    <button class="logout-btn" (click)="logout()">Logout</button>
+  </header>
+
+  <!-- Loading / Error / Empty states -->
+  <div class="profile-card" *ngIf="loading">
+    <div class="empty-state">Loading trainer profile...</div>
+  </div>
+
+  <div class="profile-card" *ngIf="error" style="color: #b91c1c; background: #fee2e2; padding: 12px; border-radius: 8px;">
+    {{ error }}
+  </div>
+
+  <div class="profile-card" *ngIf="!loading && !error && !trainer">
+    <div class="empty-state">No trainer data available.</div>
+  </div>
+
+  <!-- Main Card -->
+  <section class="profile-card" *ngIf="trainer">
+    <div class="profile-header" style="display: flex; justify-content: space-between;">
+    <!-- Identity -->
+    <div class="identity">
+      <h1>{{ trainer.name }}</h1>
+      <p class="title">{{ trainer.title }}</p>
+      <span class="exp">{{ trainer.experience }}+ Years Experience</span>
+    </div>
+     <!-- Resume -->
+    <div class="profile-section">
+      <h3>Resume</h3>
+      <a [href]="trainer.resume" target="_blank" class="resume-link">Download Resume</a>
+    </div>
+    </div>
+    <!-- Divider -->
+    <div class="divider"></div>
+
+    <!-- Skills -->
+    <div class="profile-section">
+      <h3>Core Skills</h3>
+      <div class="skills">
+        <span class="skill-chip" *ngFor="let skill of trainer.skills">
+          {{ skill }}
+        </span>
+      </div>
+    </div>
+
+    <!-- Projects -->
+    <div class="profile-section">
+      <h3>Key Projects</h3>
+      <div class="projects">
+        <div class="project-card" *ngFor="let project of trainer.projects">
+          <h4>{{ project.name }}</h4>
+          <p>{{ project.description }}</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Past Experience -->
+    <div class="profile-section">
+      <h3>Past Experience</h3>
+      <div class="total-earnings">
+        <strong>Total Earnings:</strong> {{ totalEarnings }}
+      </div>
+      <div class="past-experience">
+        <div class="exp-item" *ngFor="let exp of trainer.pastExperience">
+          <div class="exp-header">
+            <div>
+              <strong>{{ exp.company }}</strong> — {{ exp.role }}
+            </div>
+            <span class="exp-duration">{{ exp.duration }}</span>
+          </div>
+          <div class="exp-details">
+            <span class="exp-stat">Earnings: {{ exp.earnings }}</span>
+            <span class="exp-stat">Trainings: {{ exp.trainings }}</span>
+            <span class="exp-stat">Rating: {{ exp.rating }}/5</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+   
+  </section>
+
+</div>
